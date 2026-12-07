@@ -1,0 +1,50 @@
+{
+  "Python": [
+    "Python basics: variables, conditions, loops and functions",
+    "Practice small programs and debugging exercises"
+  ],
+  "SQL": [
+    "Learn SELECT, WHERE, JOIN and GROUP BY",
+    "Practice queries using a sample database"
+  ],
+  "DSA": [
+    "Revise arrays, strings, stacks, queues and searching",
+    "Solve beginner-level problems and explain time complexity"
+  ],
+  "Git": [
+    "Learn repositories, commits, branches and pull requests",
+    "Practice version control with a small project"
+  ],
+  "Problem Solving": [
+    "Practice breaking problems into smaller steps",
+    "Write pseudocode before coding"
+  ],
+  "HTML": [
+    "Learn semantic HTML elements and forms",
+    "Build a simple multi-section webpage"
+  ],
+  "CSS": [
+    "Practice box model, flexbox and responsive layouts",
+    "Style a personal portfolio page"
+  ],
+  "JavaScript": [
+    "Learn variables, functions, arrays and DOM events",
+    "Build an interactive form"
+  ],
+  "Statistics": [
+    "Revise mean, median, probability, distributions and correlation",
+    "Interpret charts and simple datasets"
+  ],
+  "Mathematics": [
+    "Revise algebra, functions, vectors and basic calculus",
+    "Solve applied problems with worked examples"
+  ],
+  "Excel": [
+    "Practice formulas, sorting, filtering and pivot tables",
+    "Analyze a small spreadsheet dataset"
+  ],
+  "Data Visualization": [
+    "Learn chart selection and clear labeling",
+    "Create charts from a small dataset"
+  ]
+}

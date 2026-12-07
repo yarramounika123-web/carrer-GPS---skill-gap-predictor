@@ -1,0 +1,189 @@
+[
+  {
+    "title": "Beginner coding tracker",
+    "desc": "Track daily coding practice using lists, functions and file handling.",
+    "skills": [
+      "Python",
+      "Problem Solving"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Expense tracker CLI",
+    "desc": "Build a command-line app that stores expenses in a CSV file and shows monthly totals.",
+    "skills": [
+      "Python",
+      "Excel"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Student database queries",
+    "desc": "Design a small student/marks database and write queries with JOIN, GROUP BY and HAVING.",
+    "skills": [
+      "SQL"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Sales analysis with SQL",
+    "desc": "Load a sales dataset into SQLite and answer 10 business questions using SQL.",
+    "skills": [
+      "SQL",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "Algorithm visualizer",
+    "desc": "Implement sorting and searching algorithms and animate each step.",
+    "skills": [
+      "DSA",
+      "JavaScript",
+      "Problem Solving"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "Contact book with data structures",
+    "desc": "Build a contact book using hash maps and a trie for fast search.",
+    "skills": [
+      "DSA",
+      "Python"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "Statistics explorer",
+    "desc": "Compute mean, median, standard deviation and correlation for a dataset and explain the results.",
+    "skills": [
+      "Statistics",
+      "Mathematics",
+      "Python"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Matrix and probability toolkit",
+    "desc": "Write functions for matrix operations and probability simulations (coin flips, dice).",
+    "skills": [
+      "Mathematics",
+      "Python"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Personal portfolio website",
+    "desc": "Create a responsive portfolio with project cards and a contact form.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Landing page clone",
+    "desc": "Recreate a simple landing page using semantic HTML, flexbox and grid.",
+    "skills": [
+      "HTML",
+      "CSS"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Interactive to-do app",
+    "desc": "Build a to-do app with add, delete, filter and local storage.",
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "Quiz app",
+    "desc": "Build a multiple-choice quiz with score tracking and result review.",
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "Problem Solving"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "Open source contribution",
+    "desc": "Fork a small repository, create a branch, fix a typo or bug and open a pull request.",
+    "skills": [
+      "Git"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Team repo workflow",
+    "desc": "Create a repo with a friend, practice branches, merges and resolving conflicts.",
+    "skills": [
+      "Git"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "Student data dashboard",
+    "desc": "Explore student performance data and present it with charts.",
+    "skills": [
+      "SQL",
+      "Data Visualization",
+      "Excel"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "Excel budget dashboard",
+    "desc": "Build a monthly budget workbook with formulas, PivotTables and charts.",
+    "skills": [
+      "Excel",
+      "Data Visualization"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "title": "COVID/weather data story",
+    "desc": "Pick a public dataset, clean it with pandas and tell a story with 4 charts.",
+    "skills": [
+      "Data Visualization",
+      "Python",
+      "Statistics"
+    ],
+    "level": "Intermediate"
+  },
+  {
+    "title": "House price predictor",
+    "desc": "Train a simple regression model and evaluate it with proper train/test splits.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Mathematics"
+    ],
+    "level": "Advanced"
+  },
+  {
+    "title": "Spam message classifier",
+    "desc": "Build a text classifier with scikit-learn and measure precision and recall.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Problem Solving"
+    ],
+    "level": "Advanced"
+  },
+  {
+    "title": "Coding puzzle solver",
+    "desc": "Solve 20 problems on arrays, strings and hash maps and write down your approach for each.",
+    "skills": [
+      "Problem Solving",
+      "DSA"
+    ],
+    "level": "Beginner"
+  }
+]

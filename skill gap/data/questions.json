@@ -1,0 +1,746 @@
+{
+  "Python": [
+    {
+      "q": "What does len([1, 2, 3]) return?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "Error"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "The list has 3 elements, so len() returns 3."
+    },
+    {
+      "q": "Which of these data types is mutable?",
+      "options": [
+        "tuple",
+        "str",
+        "int",
+        "list"
+      ],
+      "answer": 3,
+      "w": 1,
+      "exp": "Lists can be changed in place. Tuples, strings and ints are immutable."
+    },
+    {
+      "q": "What is the output of [x * 2 for x in range(3)]?",
+      "options": [
+        "[2, 4, 6]",
+        "[0, 2, 4]",
+        "[0, 1, 2]",
+        "[1, 2, 3]"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "range(3) gives 0, 1, 2, so doubling gives [0, 2, 4]."
+    },
+    {
+      "q": "What is the result of bool('False')?",
+      "options": [
+        "False",
+        "True",
+        "Error",
+        "None"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "Any non-empty string is truthy in Python, so bool('False') is True."
+    },
+    {
+      "q": "Which keyword is used to handle an exception?",
+      "options": [
+        "catch",
+        "except",
+        "handle",
+        "error"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "Python uses try/except to handle exceptions. There is no 'catch' keyword."
+    }
+  ],
+  "SQL": [
+    {
+      "q": "Which clause is used to filter rows?",
+      "options": [
+        "ORDER BY",
+        "GROUP BY",
+        "WHERE",
+        "LIMIT"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "WHERE filters rows before grouping. ORDER BY sorts, GROUP BY groups, LIMIT restricts count."
+    },
+    {
+      "q": "Which statement is used to read data from a table?",
+      "options": [
+        "SELECT",
+        "INSERT",
+        "UPDATE",
+        "CREATE"
+      ],
+      "answer": 0,
+      "w": 1,
+      "exp": "SELECT reads data. INSERT adds, UPDATE changes, CREATE makes new objects."
+    },
+    {
+      "q": "Which join returns all rows from the left table and matching rows from the right table?",
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN",
+        "SELF JOIN"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "LEFT JOIN keeps every row from the left table and fills NULL where the right table has no match."
+    },
+    {
+      "q": "Which clause filters groups after aggregation?",
+      "options": [
+        "WHERE",
+        "HAVING",
+        "DISTINCT",
+        "UNION"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "HAVING filters groups after aggregation. WHERE cannot use aggregate functions."
+    },
+    {
+      "q": "Which function counts the number of rows?",
+      "options": [
+        "SUM()",
+        "COUNT()",
+        "TOTAL()",
+        "ROWS()"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "COUNT() returns the number of rows. SUM() adds values."
+    }
+  ],
+  "DSA": [
+    {
+      "q": "What is the time complexity of binary search?",
+      "options": [
+        "O(n)",
+        "O(n log n)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "Binary search halves the search range each step, so it is O(log n)."
+    },
+    {
+      "q": "Which data structure follows LIFO (last in, first out)?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Array",
+        "Graph"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "A stack is Last In, First Out. A queue is First In, First Out."
+    },
+    {
+      "q": "What is the average time complexity of quicksort?",
+      "options": [
+        "O(n log n)",
+        "O(n^2)",
+        "O(log n)",
+        "O(n)"
+      ],
+      "answer": 0,
+      "w": 2,
+      "exp": "Quicksort averages O(n log n). Its worst case is O(n^2)."
+    },
+    {
+      "q": "Which data structure is typically used for breadth-first search (BFS)?",
+      "options": [
+        "Stack",
+        "Heap",
+        "Queue",
+        "Hash table"
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "BFS visits nodes level by level using a queue."
+    },
+    {
+      "q": "What is the worst-case time complexity of searching in an unsorted array?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n^2)"
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "In an unsorted array you may need to check every element, so it is O(n)."
+    }
+  ],
+  "Statistics": [
+    {
+      "q": "What is the median of 1, 3, 3, 6, 7, 8, 9?",
+      "options": [
+        "3",
+        "6",
+        "7",
+        "5.3"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "Sorted: 1,3,3,6,7,8,9. The middle (4th) value is 6."
+    },
+    {
+      "q": "Which is a measure of spread?",
+      "options": [
+        "Mean",
+        "Median",
+        "Standard deviation",
+        "Mode"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "Standard deviation measures how spread out values are. Mean, median and mode are averages."
+    },
+    {
+      "q": "A very small p-value (for example below 0.05) usually suggests:",
+      "options": [
+        "Strong evidence against the null hypothesis",
+        "The null hypothesis is proven true",
+        "The data is invalid",
+        "The sample is too large"
+      ],
+      "answer": 0,
+      "w": 2,
+      "exp": "A small p-value means the data would be unlikely if the null hypothesis were true. It does not prove anything."
+    },
+    {
+      "q": "A correlation coefficient of -0.9 indicates:",
+      "options": [
+        "No relationship",
+        "A weak positive relationship",
+        "A strong negative linear relationship",
+        "A causal relationship"
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "-0.9 is close to -1, so there is a strong negative linear relationship. Correlation does not prove causation."
+    },
+    {
+      "q": "If all values in a dataset are the same, the standard deviation is:",
+      "options": [
+        "1",
+        "0",
+        "Equal to the mean",
+        "Undefined"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "If every value is identical, nothing deviates from the mean, so the standard deviation is 0."
+    }
+  ],
+  "Mathematics": [
+    {
+      "q": "What is the derivative of x^2?",
+      "options": [
+        "x",
+        "2x",
+        "x^3",
+        "2"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "d/dx of x^2 is 2x (power rule)."
+    },
+    {
+      "q": "What is the determinant of the 2x2 identity matrix?",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "The identity matrix has 1s on the diagonal, so its determinant is 1."
+    },
+    {
+      "q": "What is the probability of getting two heads in two fair coin flips?",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/3",
+        "3/4"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "Each flip is heads with probability 1/2. Two in a row: 1/2 x 1/2 = 1/4."
+    },
+    {
+      "q": "What is the dot product of [1, 2] and [3, 4]?",
+      "options": [
+        "10",
+        "11",
+        "14",
+        "7"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "1x3 + 2x4 = 3 + 8 = 11."
+    },
+    {
+      "q": "What is log base 10 of 1000?",
+      "options": [
+        "2",
+        "3",
+        "10",
+        "100"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "10^3 = 1000, so log base 10 of 1000 is 3."
+    }
+  ],
+  "HTML": [
+    {
+      "q": "Which tag defines the largest heading?",
+      "options": [
+        "<h6>",
+        "<head>",
+        "<h1>",
+        "<header>"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "<h1> is the largest heading, <h6> the smallest."
+    },
+    {
+      "q": "Which attribute provides alternative text for an image?",
+      "options": [
+        "title",
+        "alt",
+        "src",
+        "href"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "The alt attribute gives alternative text for screen readers and broken images."
+    },
+    {
+      "q": "Which semantic element is meant for a block of navigation links?",
+      "options": [
+        "<nav>",
+        "<section>",
+        "<aside>",
+        "<div>"
+      ],
+      "answer": 0,
+      "w": 2,
+      "exp": "<nav> is the semantic element for navigation links."
+    },
+    {
+      "q": "Which structure is correct for an unordered list?",
+      "options": [
+        "<ol><li>Item</li></ol>",
+        "<ul><li>Item</li></ul>",
+        "<ul><item>Item</item></ul>",
+        "<list><li>Item</li></list>"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "An unordered list uses <ul> with <li> items. <ol> is ordered."
+    },
+    {
+      "q": "Which tag creates a hyperlink?",
+      "options": [
+        "<link>",
+        "<a>",
+        "<href>",
+        "<url>"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "The <a> tag with an href attribute creates a hyperlink."
+    }
+  ],
+  "CSS": [
+    {
+      "q": "Which property changes the text color?",
+      "options": [
+        "font-style",
+        "text-color",
+        "color",
+        "background"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "The color property sets text color. background sets the background."
+    },
+    {
+      "q": "Which selector targets an element with class \"card\"?",
+      "options": [
+        "#card",
+        ".card",
+        "card",
+        "*card"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "A dot selects a class. # selects an ID."
+    },
+    {
+      "q": "What does display: flex do?",
+      "options": [
+        "Hides the element",
+        "Makes the element a flexible layout container",
+        "Makes text bold",
+        "Adds a border"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "display: flex turns the element into a flexible layout container."
+    },
+    {
+      "q": "Which selector has the highest specificity?",
+      "options": [
+        "Element selector",
+        "Class selector",
+        "ID selector",
+        "Universal selector"
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "Specificity order: ID selector > class selector > element selector."
+    },
+    {
+      "q": "Which property controls the space inside an element's border?",
+      "options": [
+        "margin",
+        "padding",
+        "gap",
+        "outline"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "padding is the space inside the border. margin is the space outside."
+    }
+  ],
+  "JavaScript": [
+    {
+      "q": "Which keyword declares a block-scoped variable?",
+      "options": [
+        "var",
+        "let",
+        "def",
+        "dim"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "let (and const) are block-scoped. var is function-scoped."
+    },
+    {
+      "q": "Which array method adds an item to the end?",
+      "options": [
+        "pop()",
+        "shift()",
+        "push()",
+        "slice()"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "push() adds to the end. pop() removes from the end."
+    },
+    {
+      "q": "What is the difference between == and ===?",
+      "options": [
+        "No difference",
+        "=== compares without type coercion",
+        "== is faster",
+        "=== only works with numbers"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "=== compares value and type without coercion. == converts types first."
+    },
+    {
+      "q": "What does typeof null return?",
+      "options": [
+        "\"null\"",
+        "\"undefined\"",
+        "\"object\"",
+        "\"number\""
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "typeof null returns \"object\". This is a long-standing quirk of JavaScript."
+    },
+    {
+      "q": "Which method converts a JSON string into an object?",
+      "options": [
+        "JSON.stringify()",
+        "JSON.parse()",
+        "JSON.object()",
+        "JSON.decode()"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "JSON.parse() turns a JSON string into an object. JSON.stringify() does the reverse."
+    }
+  ],
+  "Git": [
+    {
+      "q": "Which command copies a remote repository to your machine?",
+      "options": [
+        "git push",
+        "git clone",
+        "git init",
+        "git fetch"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "git clone copies a remote repository to your machine."
+    },
+    {
+      "q": "Which command stages files for the next commit?",
+      "options": [
+        "git add",
+        "git commit",
+        "git status",
+        "git log"
+      ],
+      "answer": 0,
+      "w": 1,
+      "exp": "git add stages changes for the next commit."
+    },
+    {
+      "q": "Which command combines another branch into your current branch?",
+      "options": [
+        "git clone",
+        "git branch",
+        "git merge",
+        "git stash"
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "git merge combines another branch into the current branch."
+    },
+    {
+      "q": "What does git stash do?",
+      "options": [
+        "Deletes the repository",
+        "Temporarily shelves uncommitted changes",
+        "Pushes code to remote",
+        "Creates a new branch"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "git stash temporarily shelves uncommitted changes so you can switch tasks."
+    },
+    {
+      "q": "Which command shows the commit history?",
+      "options": [
+        "git log",
+        "git diff",
+        "git remote",
+        "git reset"
+      ],
+      "answer": 0,
+      "w": 2,
+      "exp": "git log shows the commit history."
+    }
+  ],
+  "Problem Solving": [
+    {
+      "q": "What comes next in the series 2, 4, 8, 16, ...?",
+      "options": [
+        "24",
+        "30",
+        "32",
+        "18"
+      ],
+      "answer": 2,
+      "w": 1,
+      "exp": "Each number doubles: 2, 4, 8, 16, 32."
+    },
+    {
+      "q": "What is the best first step when facing a new problem?",
+      "options": [
+        "Start coding immediately",
+        "Understand the problem and its constraints",
+        "Search for the final answer",
+        "Skip edge cases"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "Understanding the problem and its constraints comes before writing any code."
+    },
+    {
+      "q": "What is an efficient way to detect duplicates in a list?",
+      "options": [
+        "Compare every pair with nested loops",
+        "Use a hash set while scanning once",
+        "Sort it three times",
+        "Delete random items"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "A hash set gives O(1) lookups, so one pass finds duplicates in O(n)."
+    },
+    {
+      "q": "A train travels at 60 km/h for 2.5 hours. How far does it go?",
+      "options": [
+        "120 km",
+        "140 km",
+        "150 km",
+        "160 km"
+      ],
+      "answer": 2,
+      "w": 2,
+      "exp": "Distance = speed x time = 60 x 2.5 = 150 km."
+    },
+    {
+      "q": "You have 8 balls, one slightly heavier, and a balance scale. Minimum weighings to find it?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "Weigh 3 vs 3. If equal, the heavy ball is among the other 2, weigh them. If not equal, take the heavier 3 and weigh 1 vs 1. Always 2 weighings."
+    }
+  ],
+  "Excel": [
+    {
+      "q": "Which formula adds the values in A1 to A5?",
+      "options": [
+        "=ADD(A1:A5)",
+        "=SUM(A1:A5)",
+        "=TOTAL(A1:A5)",
+        "=PLUS(A1:A5)"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "SUM adds a range of cells. There is no ADD or TOTAL function."
+    },
+    {
+      "q": "Which function looks up a value in the first column of a table and returns a value from another column?",
+      "options": [
+        "VLOOKUP",
+        "CONCAT",
+        "ROUND",
+        "TRIM"
+      ],
+      "answer": 0,
+      "w": 1,
+      "exp": "VLOOKUP searches the first column and returns a value from another column."
+    },
+    {
+      "q": "Which feature quickly summarizes large data by grouping and aggregating?",
+      "options": [
+        "Data validation",
+        "PivotTable",
+        "Freeze panes",
+        "Flash fill"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "PivotTables group and aggregate large data quickly."
+    },
+    {
+      "q": "What does =COUNTIF(A1:A10, \">5\") return?",
+      "options": [
+        "Sum of values above 5",
+        "Count of cells greater than 5",
+        "Count of all cells",
+        "Average of values above 5"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "COUNTIF counts the cells that meet a condition. Here, cells greater than 5."
+    },
+    {
+      "q": "Which symbol makes a cell reference absolute, as in $A$1?",
+      "options": [
+        "#",
+        "$",
+        "&",
+        "@"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "The $ sign locks the row/column, making the reference absolute."
+    }
+  ],
+  "Data Visualization": [
+    {
+      "q": "Which chart is best for showing a trend over time?",
+      "options": [
+        "Line chart",
+        "Pie chart",
+        "Radar chart",
+        "Treemap"
+      ],
+      "answer": 0,
+      "w": 1,
+      "exp": "Line charts show change over time."
+    },
+    {
+      "q": "Which chart shows the distribution of one numeric variable?",
+      "options": [
+        "Scatter plot",
+        "Histogram",
+        "Line chart",
+        "Donut chart"
+      ],
+      "answer": 1,
+      "w": 1,
+      "exp": "A histogram shows how values of one numeric variable are distributed."
+    },
+    {
+      "q": "A scatter plot is mainly used to show:",
+      "options": [
+        "Parts of a whole",
+        "Relationship between two numeric variables",
+        "A single total",
+        "Rankings only"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "Scatter plots show the relationship between two numeric variables."
+    },
+    {
+      "q": "Why is a truncated y-axis on a bar chart misleading?",
+      "options": [
+        "It makes charts load slowly",
+        "It exaggerates differences between bars",
+        "It hides the title",
+        "It changes the data"
+      ],
+      "answer": 1,
+      "w": 2,
+      "exp": "Starting the y-axis above zero makes small differences look much bigger than they are."
+    },
+    {
+      "q": "Which chart is generally best for comparing categories?",
+      "options": [
+        "Bar chart",
+        "Line chart",
+        "Histogram",
+        "Heatmap"
+      ],
+      "answer": 0,
+      "w": 2,
+      "exp": "Bar charts make it easy to compare values across categories."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Python Developer": {
+    "Python": 80,
+    "SQL": 65,
+    "DSA": 65,
+    "Git": 55,
+    "Problem Solving": 70
+  },
+  "Web Developer": {
+    "HTML": 75,
+    "CSS": 75,
+    "JavaScript": 75,
+    "SQL": 55,
+    "Git": 55
+  },
+  "Data Analyst": {
+    "Python": 70,
+    "SQL": 80,
+    "Statistics": 75,
+    "Excel": 70,
+    "Data Visualization": 70
+  },
+  "Machine Learning Engineer": {
+    "Python": 80,
+    "Statistics": 80,
+    "Mathematics": 75,
+    "SQL": 65,
+    "DSA": 65
+  }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career GPS | Student Skill Gap Predictor</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">◎</span><span><b>Career GPS</b><small>AI SKILL ANALYZER</small></span></a>
+    <div class="nav-label">ANALYSE</div>
+    <button class="nav-item active" data-target="analysis"><span>◉</span><span><b>Skill Gaps</b><small>What’s missing</small></span></button>
+    <button class="nav-item" data-target="roadmap"><span>▤</span><span><b>Roadmap</b><small>Step-by-step plan</small></span></button>
+    <button class="nav-item" data-target="projects"><span>⚒</span><span><b>Projects</b><small>Build to close gaps</small></span></button>
+    <div class="nav-label progress-label">TRACK PROGRESS</div>
+    <button class="nav-item" data-target="history"><span>✧</span><span><b>Progress Check</b><small>Review your attempts</small></span></button>
+    <div class="sidebar-bottom"><span class="online-dot"></span> Your learning journey starts here</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div class="mobile-brand">◎ Career GPS</div><div class="top-actions"><span class="status-dot"></span><span>Student workspace</span><button class="icon-btn" id="themeBtn" title="Toggle theme">☼</button><button class="new-btn" id="newAnalysis">＋ New analysis</button></div></header>
+    <section class="page-section active" id="analysis">
+      <div class="eyebrow">GAP ANALYSIS</div>
+      <div class="heading-row"><div><h1>Skills You Need to Acquire</h1><p class="subtitle">Discover what you already know and what to learn next.</p></div><span class="count-pill" id="roleCount">4 career paths</span></div>
+      <div class="panel form-panel" id="assessmentPanel">
+        <div class="panel-heading"><div><h2>Start your skill assessment</h2><p>Choose a career role and rate your current skills.</p></div><span class="step-tag">01 / ASSESS</span></div>
+        <div class="form-grid">
+          <label class="field">Your name<input id="studentName" type="text" placeholder="Enter your name" maxlength="80"></label>
+          <label class="field">Target career role<select id="careerRole"></select></label>
+        </div>
+        <div class="skills-heading"><div><h3>Rate your current skills</h3><p>0 = Beginner · 100 = Confident</p></div><span class="skill-count" id="skillCount"></span></div>
+        <div id="skillInputs" class="skill-inputs"></div>
+        <button class="primary-btn" id="analyzeBtn">Analyze my skill gaps <span>→</span></button>
+        <p class="fine-print">Your scores are used to create a learning plan. This prototype provides guidance, not a guaranteed job-readiness result.</p>
+      </div>
+      <div id="results" class="results hidden">
+        <div class="result-summary">
+          <div><div class="eyebrow">YOUR PERSONALIZED REPORT</div><h2 id="resultTitle">Your skill gap report</h2><p id="resultSubtitle"></p></div>
+          <div class="readiness"><span>READINESS PROFILE</span><b id="readinessText">Developing</b></div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><span>Skills to build</span><b id="gapsCount">0</b><small>Need more practice</small></div>
+          <div class="stat-card"><span>Skills on target</span><b id="matchedCount">0</b><small>Meet the role target</small></div>
+          <div class="stat-card"><span>Average skill gap</span><b id="averageGap">0</b><small>Points out of 100</small></div>
+        </div>
+        <div class="results-heading"><div><div class="eyebrow">YOUR ROLE MATCH</div><h2>Skills to focus on</h2></div><button class="outline-btn" id="editAssessment">Edit assessment</button></div>
+        <div class="role-cards" id="gapCards"></div>
+        <div class="panel roadmap-panel"><div class="panel-heading"><div><div class="eyebrow">NEXT STEPS</div><h2>Your learning roadmap</h2></div><span class="step-tag">02 / IMPROVE</span></div><div id="recommendations"></div></div>
+      </div>
+    </section>
+
+    <section class="page-section" id="roadmap">
+      <div class="eyebrow">YOUR ACTION PLAN</div><h1>Learning Roadmap</h1><p class="subtitle">A focused plan is created after you complete a skill assessment.</p>
+      <div class="empty-state"><div class="empty-icon">▤</div><h2>Your roadmap will appear here</h2><p>Complete an assessment to get prioritized skills and practical learning steps.</p><button class="primary-btn" data-go="analysis">Start assessment →</button></div>
+    </section>
+    <section class="page-section" id="projects">
+      <div class="eyebrow">PRACTICE BY BUILDING</div><h1>Projects to Build</h1><p class="subtitle">Small projects help turn a skill into something you can demonstrate.</p>
+      <div class="project-grid">
+        <article class="project-card"><span class="project-icon">⌨</span><h3>Beginner coding tracker</h3><p>Use Python basics, lists and file handling to track daily coding practice.</p><span class="tag">Python · Problem Solving</span></article>
+        <article class="project-card"><span class="project-icon">▦</span><h3>Student data dashboard</h3><p>Use SQL and charts to explore student performance data.</p><span class="tag">SQL · Data Visualization</span></article>
+        <article class="project-card"><span class="project-icon">◇</span><h3>Personal portfolio</h3><p>Create a responsive portfolio with project cards and a contact form.</p><span class="tag">HTML · CSS · JavaScript</span></article>
+      </div>
+    </section>
+    <section class="page-section" id="history">
+      <div class="eyebrow">TRACK YOUR GROWTH</div><h1>Progress Check</h1><p class="subtitle">Your saved assessments will be listed here.</p>
+      <div class="panel history-panel"><div class="panel-heading"><h2>Recent assessments</h2><button class="outline-btn" id="refreshHistory">Refresh</button></div><div id="historyList" class="history-list"><p class="muted">Loading your assessments…</p></div></div>
+    </section>
+    <footer>Career GPS · Student Skill Gap Predictor <span>Built to support learning and career planning</span></footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
